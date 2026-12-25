@@ -1,59 +1,67 @@
 from pathlib import Path
-import pypandoc
 
 readme = r'''<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=34&duration=2800&pause=900&color=D6C928&center=true&vCenter=true&width=760&height=70&lines=HEY%2C+I'M+SHUBHAM+SATI;I+BUILD+THINGS+THAT+WORK;CODE.+CREATE.+EXPERIMENT." alt="Typing introduction" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=242424&height=220&section=header&text=HEY,%20I'M%20SHUBHAM%20SATI&fontSize=38&fontColor=D6C928&fontAlignY=40&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20DATA%20ANALYTICS&descSize=17&descColor=FFFFFF&descAlignY=62" width="100%" alt="Shubham Sati — Software Developer and Data Analytics"/>
 
-### `COLD-ARTIST` &nbsp;·&nbsp; Developer &nbsp;·&nbsp; Curious by default
+<br/>
 
-*Turning ideas into useful applications — and exploring the stories hidden in data.*
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=22&duration=2800&pause=900&color=D6C928&center=true&vCenter=true&width=720&height=45&lines=I+BUILD+PRACTICAL+SOFTWARE;I+EXPLORE+DATA+AND+FIND+INSIGHTS;I+TURN+IDEAS+INTO+WORKING+PROJECTS" alt="Animated tagline"/>
+
+**`COLD-ARTIST`** &nbsp;·&nbsp; Curious by default
+
+*Building useful applications and uncovering meaningful patterns in data.*
 
 <br/>
 
 <a href="https://github.com/Cold-artist?tab=repositories">
-  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-242424?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work"/>
+  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK- D6C928?style=for-the-badge&logo=github&logoColor=242424" alt="Explore my work"/>
 </a>
 &nbsp;
 <a href="mailto:shubhamsati333@gmail.com">
-  <img src="https://img.shields.io/badge/LET'S_CONNECT-D6C928?style=for-the-badge&logo=gmail&logoColor=242424" alt="Email me"/>
+  <img src="https://img.shields.io/badge/GET_IN_TOUCH-FFFFFF?style=for-the-badge&logo=gmail&logoColor=242424" alt="Get in touch"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=D6C928&height=2&section=header" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D6C928&height=3&section=header" width="100%" alt=""/>
 
 </div>
 
-## A little about me
+## About me
 
-I'm **Shubham**, a Computer Applications graduate who enjoys building practical software, working with data, and figuring out how things work behind the scenes.
+I'm **Shubham**, a Computer Applications graduate interested in both **software development and data analytics**. I enjoy building practical applications, developing backend functionality, working with databases, and analysing data to discover useful insights.
 
-I like moving between backend development and data projects — from turning an idea into a working web application to exploring datasets and finding useful patterns.
+I like taking an idea from its early stages and turning it into something that works — whether that's a web application, a database-driven solution, or an analysis that helps explain what's happening in the data.
 
-- Building with **Python, Flask, SQL and PostgreSQL**
-- Exploring **data analysis, visualization and business insights**
-- Interested in clean, useful products — not just code that looks good
-- Always learning, experimenting and improving
+- Developing backend applications using **Python and Flask**
+- Working with **SQL, PostgreSQL and MySQL** to store, query and manage data
+- Exploring data analysis and visualisation with **Python, Pandas, Excel and Power BI**
+- Continuously improving my problem-solving and development skills
 
-<br/>
-
-## What I work with
+## Tech stack
 
 <div align="center">
 
-| DEVELOPMENT | DATA | TOOLS |
-|:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=python,flask,html,css" height="42" alt="Python, Flask, HTML and CSS"/> | <img src="https://skillicons.dev/icons?i=mysql,postgres" height="42" alt="MySQL and PostgreSQL"/> | <img src="https://skillicons.dev/icons?i=git,github,vscode" height="42" alt="Git, GitHub and VS Code"/> |
-| Python · Flask · HTML · CSS | SQL · MySQL · PostgreSQL · Power BI · Excel | Git · GitHub · VS Code |
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,js,mysql" alt="Python, JavaScript and MySQL"/>
+
+**Backend & Data**
+
+<img src="https://skillicons.dev/icons?i=flask,postgres" alt="Flask and PostgreSQL"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=242424" alt="Power BI"/>
+&nbsp;
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Microsoft Excel"/>
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub and VS Code"/>
 
 </div>
 
-<br/>
-
-## Selected work
-
-<div align="center">
+## Selected projects
 
 <table>
 <tr>
@@ -61,24 +69,22 @@ I like moving between backend development and data projects — from turning an 
 
 ### 01 / JAMS HOMECARE
 
-A healthcare services platform built to help a local clinic manage its online services, bookings and products.
+A healthcare services platform built for a local clinic, bringing services, product listings and customer bookings into one place.
 
-**Built with:** Python · Flask · PostgreSQL · Razorpay · Cloudinary
+**Stack:** Python · Flask · PostgreSQL · Razorpay · Cloudinary
 
-<a href="https://github.com/Cold-artist/jams-homecare"><b>VIEW REPOSITORY ↗</b></a>
-&nbsp;·&nbsp;
-<a href="https://jams-homecare.onrender.com/"><b>LIVE SITE ↗</b></a>
+[Repository ↗](https://github.com/Cold-artist/jams-homecare) &nbsp;·&nbsp; [Live site ↗](https://jams-homecare.onrender.com/)
 
 </td>
 <td width="50%" valign="top">
 
 ### 02 / RETAIL CUSTOMER BEHAVIOR
 
-An analysis of retail customer behaviour to explore sales trends, product performance and purchasing patterns.
+A data analytics project exploring retail sales trends, product performance, customer behaviour and purchasing patterns.
 
-**Built with:** Python · Pandas · NumPy · SQL · Power BI
+**Stack:** Python · Pandas · NumPy · SQL · Power BI
 
-<a href="https://github.com/Cold-artist/retail-customer-behavior-analysis"><b>VIEW REPOSITORY ↗</b></a>
+[Repository ↗](https://github.com/Cold-artist/retail-customer-behavior-analysis)
 
 </td>
 </tr>
@@ -87,76 +93,51 @@ An analysis of retail customer behaviour to explore sales trends, product perfor
 
 ### 03 / MARKET SENTIMENT
 
-Exploring how the Fear & Greed Index relates to trader behaviour and profitability.
+An analysis exploring how the Fear & Greed Index relates to trader behaviour and profitability.
 
-**Built with:** Python · Jupyter Notebook · Data Analysis
+**Stack:** Python · Jupyter Notebook · Data Analysis
 
-<a href="https://github.com/Cold-artist/market-sentiment-trader-behavior-analysis"><b>VIEW REPOSITORY ↗</b></a>
+[Repository ↗](https://github.com/Cold-artist/market-sentiment-trader-behavior-analysis)
 
 </td>
 <td width="50%" valign="top">
 
-### 04 / MORE EXPERIMENTS
+### 04 / MORE IN PROGRESS
 
-Small builds, new ideas and experiments live in my repositories. I'm always exploring what I can make next.
+I use my repositories to experiment, learn new tools and turn ideas into practical projects.
 
-<a href="https://github.com/Cold-artist?tab=repositories"><b>BROWSE ALL REPOSITORIES ↗</b></a>
+[Explore all repositories ↗](https://github.com/Cold-artist?tab=repositories)
 
 </td>
 </tr>
 </table>
 
-</div>
-
-<br/>
-
-## The GitHub corner
+## Let's connect
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Cold-artist&show_icons=true&hide_border=true&bg_color=ffffff&title_color=242424&icon_color=D6C928&text_color=555555&ring_color=D6C928" alt="Shubham's GitHub stats"/>
-&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cold-artist&layout=compact&hide_border=true&bg_color=ffffff&title_color=242424&text_color=555555" alt="Most used languages"/>
+I'm always interested in learning, collaborating and connecting with people building useful things.
 
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Cold-artist&bg_color=ffffff&color=555555&line=D6C928&point=242424&area=true&hide_border=true" width="96%" alt="GitHub contribution activity graph"/>
-
-</div>
-
-<br/>
-
-## Outside the code
-
-I believe good work comes from staying curious, trying things, and being willing to start before you have everything figured out.
-
-<div align="center">
-
-**THINK CLEARLY. BUILD BRAVELY. KEEP EXPERIMENTING.**
-
-<br/>
-
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LINKEDIN-242424?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-&nbsp;
 <a href="https://github.com/Cold-artist">
-  <img src="https://img.shields.io/badge/GITHUB-D6C928?style=flat-square&logo=github&logoColor=242424" alt="GitHub"/>
+  <img src="https://img.shields.io/badge/GITHUB-242424?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
 </a>
 &nbsp;
 <a href="mailto:shubhamsati333@gmail.com">
-  <img src="https://img.shields.io/badge/EMAIL-242424?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+  <img src="https://img.shields.io/badge/EMAIL-D6C928?style=for-the-badge&logo=gmail&logoColor=242424" alt="Email"/>
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=D6C928&height=90&section=footer" width="100%" alt="Yellow wave footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=D6C928&height=110&section=footer" width="100%" alt="Yellow wave footer"/>
 
-<sub>Made with curiosity, caffeine, and a lot of trial and error.</sub>
+<sub>Think clearly. Build bravely. Keep experimenting.</sub>
 
 </div>
 '''
 
+# Correct a small badge URL typo (spaces are not valid in the badge label URL).
+readme = readme.replace("EXPLORE_MY_WORK- D6C928", "EXPLORE_MY_WORK-D6C928")
+
 out = Path("/mnt/data/README.md")
-pypandoc.convert_text(readme, "md", format="md", outputfile=str(out), extra_args=["--standalone"])
-print(f"Created: {out} ({out.stat().st_size} bytes)")
+out.write_text(readme, encoding="utf-8")
+print(f"Updated README.md successfully ({out.stat().st_size:,} bytes).")
