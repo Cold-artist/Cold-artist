@@ -1,94 +1,162 @@
-<div align="center">
+from pathlib import Path
+import pypandoc
 
-<img width="100%" alt="Shubham Sati" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f33,50:16324f,100:2f5d8a&height=230&section=header&text=Shubham%20Sati&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cold-artist%20%7C%20Turning%20data%20into%20decisions&descAlignY=57&descSize=19" />
+readme = r'''<div align="center">
 
-<img alt="Typing introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3B75AF&center=true&vCenter=true&width=600&lines=Hey%2C+welcome+to+my+profile+%F0%9F%91%8B;Python+%2B+SQL+%2B+Power+BI;Turning+raw+data+into+stories;BCA+student%2C+always+building" />
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=34&duration=2800&pause=900&color=D6C928&center=true&vCenter=true&width=760&height=70&lines=HEY%2C+I'M+SHUBHAM+SATI;I+BUILD+THINGS+THAT+WORK;CODE.+CREATE.+EXPERIMENT." alt="Typing introduction" />
 
-<p>
-  <a href="mailto:shubhamsati333@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-2f5d8a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/Cold-artist?tab=repositories"><img alt="My repositories" src="https://img.shields.io/badge/My_work-0b1f33?style=for-the-badge&logo=github&logoColor=white" /></a>
-</p>
+### `COLD-ARTIST` &nbsp;·&nbsp; Developer &nbsp;·&nbsp; Curious by default
 
-</div>
+*Turning ideas into useful applications — and exploring the stories hidden in data.*
 
-## 👨‍💻 Who is Shubham Sati?
+<br/>
 
-```python
-class ShubhamSati:
-    name     = "Shubham Sati"
-    studies  = "BCA"
-    toolkit  = ["Python", "SQL", "Power BI"]
-    mindset  = "Ask why, check the data, then build"
+<a href="https://github.com/Cold-artist?tab=repositories">
+  <img src="https://img.shields.io/badge/EXPLORE_MY_WORK-242424?style=for-the-badge&logo=github&logoColor=white" alt="Explore my work"/>
+</a>
+&nbsp;
+<a href="mailto:shubhamsati333@gmail.com">
+  <img src="https://img.shields.io/badge/LET'S_CONNECT-D6C928?style=for-the-badge&logo=gmail&logoColor=242424" alt="Email me"/>
+</a>
 
-    def what_i_do(self):
-        return "messy data -> clear insights -> useful decisions"
-```
+<br/><br/>
 
-## 🛠️ Tech stack
-
-<div align="center">
-
-**Programming and web**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![Java](https://img.shields.io/badge/Java-E76F00?style=for-the-badge&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white)
-
-**Data analytics**
-
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge)
+<img src="https://capsule-render.vercel.app/api?type=rect&color=D6C928&height=2&section=header" width="100%" alt=""/>
 
 </div>
 
-## 🚀 Featured projects
+## A little about me
+
+I'm **Shubham**, a Computer Applications graduate who enjoys building practical software, working with data, and figuring out how things work behind the scenes.
+
+I like moving between backend development and data projects — from turning an idea into a working web application to exploring datasets and finding useful patterns.
+
+- Building with **Python, Flask, SQL and PostgreSQL**
+- Exploring **data analysis, visualization and business insights**
+- Interested in clean, useful products — not just code that looks good
+- Always learning, experimenting and improving
+
+<br/>
+
+## What I work with
+
+<div align="center">
+
+| DEVELOPMENT | DATA | TOOLS |
+|:---:|:---:|:---:|
+| <img src="https://skillicons.dev/icons?i=python,flask,html,css" height="42" alt="Python, Flask, HTML and CSS"/> | <img src="https://skillicons.dev/icons?i=mysql,postgres" height="42" alt="MySQL and PostgreSQL"/> | <img src="https://skillicons.dev/icons?i=git,github,vscode" height="42" alt="Git, GitHub and VS Code"/> |
+| Python · Flask · HTML · CSS | SQL · MySQL · PostgreSQL · Power BI · Excel | Git · GitHub · VS Code |
+
+</div>
+
+<br/>
+
+## Selected work
+
+<div align="center">
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Cold-artist/retail-customer-behavior-analysis">🛍️ Retail Customer Behavior</a></h3>
-<p>Uncovering sales trends, product performance and buying patterns.</p>
-<p><code>Python</code> <code>SQL</code> <code>Power BI</code></p>
+
+### 01 / JAMS HOMECARE
+
+A healthcare services platform built to help a local clinic manage its online services, bookings and products.
+
+**Built with:** Python · Flask · PostgreSQL · Razorpay · Cloudinary
+
+<a href="https://github.com/Cold-artist/jams-homecare"><b>VIEW REPOSITORY ↗</b></a>
+&nbsp;·&nbsp;
+<a href="https://jams-homecare.onrender.com/"><b>LIVE SITE ↗</b></a>
+
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Cold-artist/market-sentiment-trader-behavior-analysis">📈 Market Sentiment Analysis</a></h3>
-<p>How the Fear &amp; Greed index affects trading behavior and profitability.</p>
-<p><code>Python</code> <code>Jupyter</code></p>
+
+### 02 / RETAIL CUSTOMER BEHAVIOR
+
+An analysis of retail customer behaviour to explore sales trends, product performance and purchasing patterns.
+
+**Built with:** Python · Pandas · NumPy · SQL · Power BI
+
+<a href="https://github.com/Cold-artist/retail-customer-behavior-analysis"><b>VIEW REPOSITORY ↗</b></a>
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Cold-artist/deepthought-reflection-tree">🌳 DeepThought Reflection Tree</a></h3>
-<p>A Python project.</p>
-<p><code>Python</code></p>
+
+### 03 / MARKET SENTIMENT
+
+Exploring how the Fear & Greed Index relates to trader behaviour and profitability.
+
+**Built with:** Python · Jupyter Notebook · Data Analysis
+
+<a href="https://github.com/Cold-artist/market-sentiment-trader-behavior-analysis"><b>VIEW REPOSITORY ↗</b></a>
+
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/Cold-artist/Data-guard">🛡️ Data Guard</a></h3>
-<p>A Python project.</p>
-<p><code>Python</code></p>
-</td>
-</tr>
-<tr>
-<td colspan="2" valign="top">
-<h3><a href="https://github.com/Cold-artist/jams-homecare">🏠 Jams Homecare</a></h3>
-<p>Website project for Jams Homecare.</p>
-<p><code>HTML</code></p>
+
+### 04 / MORE EXPERIMENTS
+
+Small builds, new ideas and experiments live in my repositories. I'm always exploring what I can make next.
+
+<a href="https://github.com/Cold-artist?tab=repositories"><b>BROWSE ALL REPOSITORIES ↗</b></a>
+
 </td>
 </tr>
 </table>
 
-## 🐍 Contribution snake
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Cold-artist/Cold-artist/output/snake-dark.svg" />
-  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Cold-artist/Cold-artist/output/snake.svg" />
-</picture>
 </div>
+
+<br/>
+
+## The GitHub corner
 
 <div align="center">
 
-<img width="100%" alt="Thanks for visiting" src="https://capsule-render.vercel.app/api?type=waving&color=0:2f5d8a,50:16324f,100:0b1f33&height=150&section=footer&text=Thanks%20for%20visiting&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=70" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Cold-artist&show_icons=true&hide_border=true&bg_color=ffffff&title_color=242424&icon_color=D6C928&text_color=555555&ring_color=D6C928" alt="Shubham's GitHub stats"/>
+&nbsp;
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Cold-artist&layout=compact&hide_border=true&bg_color=ffffff&title_color=242424&text_color=555555" alt="Most used languages"/>
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Cold-artist&bg_color=ffffff&color=555555&line=D6C928&point=242424&area=true&hide_border=true" width="96%" alt="GitHub contribution activity graph"/>
 
 </div>
+
+<br/>
+
+## Outside the code
+
+I believe good work comes from staying curious, trying things, and being willing to start before you have everything figured out.
+
+<div align="center">
+
+**THINK CLEARLY. BUILD BRAVELY. KEEP EXPERIMENTING.**
+
+<br/>
+
+<a href="https://www.linkedin.com/">
+  <img src="https://img.shields.io/badge/LINKEDIN-242424?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://github.com/Cold-artist">
+  <img src="https://img.shields.io/badge/GITHUB-D6C928?style=flat-square&logo=github&logoColor=242424" alt="GitHub"/>
+</a>
+&nbsp;
+<a href="mailto:shubhamsati333@gmail.com">
+  <img src="https://img.shields.io/badge/EMAIL-242424?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=D6C928&height=90&section=footer" width="100%" alt="Yellow wave footer"/>
+
+<sub>Made with curiosity, caffeine, and a lot of trial and error.</sub>
+
+</div>
+'''
+
+out = Path("/mnt/data/README.md")
+pypandoc.convert_text(readme, "md", format="md", outputfile=str(out), extra_args=["--standalone"])
+print(f"Created: {out} ({out.stat().st_size} bytes)")
