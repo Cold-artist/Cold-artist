@@ -1,12 +1,12 @@
 <div align="center">
 
-<img width="100%" alt="Shubham Sati" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:4f46e5,100:06b6d4&height=230&section=header&text=Shubham%20Sati&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cold-artist%20%7C%20Turning%20data%20into%20decisions&descAlignY=57&descSize=19" />
+<img width="100%" alt="Shubham Sati" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f33,50:16324f,100:2f5d8a&height=230&section=header&text=Shubham%20Sati&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Cold-artist%20%7C%20Turning%20data%20into%20decisions&descAlignY=57&descSize=19" />
 
-<img alt="Typing introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=6366F1&center=true&vCenter=true&width=600&lines=Hey%2C+welcome+to+my+profile+%F0%9F%91%8B;Python+%2B+SQL+%2B+Power+BI;Turning+raw+data+into+stories;BCA+student%2C+always+building" />
+<img alt="Typing introduction" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=3B75AF&center=true&vCenter=true&width=600&lines=Hey%2C+welcome+to+my+profile+%F0%9F%91%8B;Python+%2B+SQL+%2B+Power+BI;Turning+raw+data+into+stories;BCA+student%2C+always+building" />
 
 <p>
-  <a href="mailto:shubhamsati333@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-4f46e5?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://github.com/Cold-artist?tab=repositories"><img alt="My repositories" src="https://img.shields.io/badge/My_work-0f172a?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:shubhamsati333@gmail.com"><img alt="Email me" src="https://img.shields.io/badge/Email_me-2f5d8a?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://github.com/Cold-artist?tab=repositories"><img alt="My repositories" src="https://img.shields.io/badge/My_work-0b1f33?style=for-the-badge&logo=github&logoColor=white" /></a>
 </p>
 
 </div>
@@ -69,14 +69,14 @@ class ShubhamSati:
 <p><code>Python</code></p>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<h3><a href="https://github.com/Cold-artist/jams-homecare">🏠 Jams Homecare</a></h3>
+<p>Website project for Jams Homecare.</p>
+<p><code>HTML</code></p>
+</td>
+</tr>
 </table>
-
-## 📊 GitHub analytics
-
-<div align="center">
-<img height="180" alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Cold-artist&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="180" alt="Most used languages" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Cold-artist&layout=compact&theme=tokyonight&hide_border=true" />
-</div>
 
 ## 🐍 Contribution snake
 
@@ -89,6 +89,6 @@ class ShubhamSati:
 
 <div align="center">
 
-<img width="100%" alt="Thanks for visiting" src="https://capsule-render.vercel.app/api?type=waving&color=0:06b6d4,50:4f46e5,100:0f172a&height=150&section=footer&text=Thanks%20for%20visiting&fontSize=28&fontColor=ffffff&animation=twinkling&fontAlignY=70" />
+<img width="100%" alt="Thanks for visiting" src="https://capsule-render.vercel.app/api?type=waving&color=0:2f5d8a,50:16324f,100:0b1f33&height=150&section=footer&text=Thanks%20for%20visiting&fontSize=28&fontColor=ffffff&animation=fadeIn&fontAlignY=70" />
 
 </div>
