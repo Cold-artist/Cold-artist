@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=171717&height=210&section=header&text=SHUBHAM%20SATI&fontSize=54&fontColor=F0D83A&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20DEVELOPMENT%20%20%7C%20%20DATA%20ANALYTICS&descSize=17&descColor=FFFFFF&descAlignY=65" width="100%" alt="Shubham Sati, Software Development and Data Analytics"/>
+<img src="./name-banner.png" width="100%" alt="Shubham Sati"/>
 
 <br/>
 
@@ -10,7 +10,7 @@
 
 <a href="https://github.com/Cold-artist?tab=repositories"><img src="https://img.shields.io/badge/VIEW%20MY%20PROJECTS-BAA51B?style=for-the-badge&logo=github&logoColor=171717" alt="View my projects"/></a>
 &nbsp;
-<a href="https://jams-homecare.onrender.com/"><img src="https://img.shields.io/badge/LIVE%20DEMO-F0D83A?style=for-the-badge&logo=render&logoColor=171717" alt="Jams Homecare live demo"/></a>
+<a href="https://shubham-portfolio-3du.pages.dev/"><img src="https://img.shields.io/badge/PORTFOLIO-F0D83A?style=for-the-badge&logo=cloudflarepages&logoColor=171717" alt="My portfolio"/></a>
 &nbsp;
 <a href="mailto:shubhamsati333@gmail.com"><img src="https://img.shields.io/badge/CONTACT%20ME-292929?style=for-the-badge&logo=gmail&logoColor=FFFFFF" alt="Contact me"/></a>
 
@@ -34,7 +34,7 @@ I'm **Shubham**, a BCA student focused on **software development and data analyt
 
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=python,html,css" alt="Python, HTML and CSS"/>
+<img src="https://skillicons.dev/icons?i=python,js,html,css" alt="Python, JavaScript, HTML and CSS"/>
 &nbsp;
 <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL"/>
 
