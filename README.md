@@ -22,8 +22,8 @@
 
 ## 01 — About
 
-- ** I am:** Shubham, a BCA graduate based in India who builds practical projects with code and data.
-- ** I do:** Backend web apps, database work, and turning messy datasets into something clear.
+-  I am: Shubham, a BCA graduate based in India who builds practical projects with code and data.
+-  I do: Backend web apps, database work, and turning messy datasets into something clear.
 - **Stack:** Mainly Python, Flask, SQL, Power BI, and JavaScript.
 - **Focus:** Shipping clean, working projects and sharpening the fundamentals along the way.
 - **Outside the code:** Exploring new tools, breaking down how things work, and collaborating on interesting builds.
