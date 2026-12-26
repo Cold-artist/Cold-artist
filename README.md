@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./name-banner.png" width="100%" alt="Shubham Sati"/>
+<img src="./goku.gif" width="100%" alt="Shubham Sati"/>
 
 <br/>
 
