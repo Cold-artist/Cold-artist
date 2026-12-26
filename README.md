@@ -22,9 +22,11 @@
 
 ## 01 — About
 
-## 01 — About
-
-I'm **Shubham**, a BCA graduate based in India. I work with Python, SQL, and web technologies to build practical apps, handle databases, and make sense of raw data. Right now, I'm focused on shipping clean, reliable projects and getting sharper with the fundamentals.
+- ** I am:** Shubham, a BCA graduate based in India who builds practical projects with code and data.
+- ** I do:** Backend web apps, database work, and turning messy datasets into something clear.
+- **Stack:** Mainly Python, Flask, SQL, Power BI, and JavaScript.
+- **Focus:** Shipping clean, working projects and sharpening the fundamentals along the way.
+- **Outside the code:** Exploring new tools, breaking down how things work, and collaborating on interesting builds.
 
 
 ## 02 — Tools I use
