@@ -22,11 +22,10 @@
 
 ## 01 — About
 
-I'm **Shubham**, a BCA student focused on **software development and data analytics**. I like taking an idea, breaking it into smaller problems and turning it into a working project.
+## 01 — About
 
-- **Software development:** Backend applications and database-driven features with Python and Flask.
-- **Data analytics:** Exploring datasets, querying with SQL and presenting findings in Power BI and Excel.
-- **Currently improving:** Development fundamentals, analytical thinking and end-to-end problem solving.
+I'm **Shubham**, a BCA graduate based in India. I work with Python, SQL, and web technologies to build practical apps, handle databases, and make sense of raw data. Right now, I'm focused on shipping clean, reliable projects and getting sharper with the fundamentals.
+
 
 ## 02 — Tools I use
 
